@@ -1,0 +1,5 @@
+numpy>=2
+scipy
+scikit-learn
+matplotlib>=3.9
+xraylarch==2026.3.1
